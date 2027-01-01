@@ -37,7 +37,7 @@ Hesap gerektirmeyen, gizlilik odaklı CV oluşturma platformu. 10 şablon, canl�
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `IndexedDB` `Google Gemini`
 
-### [Mobil Farkındalık Uygulaması](https://github.com/azizcayirogluu/mobilFarkindalikUygulamasi)
+### [Kahraman Dostum](https://github.com/azizcayirogluu/mobilFarkindalikUygulamasi)
 
 Çocuklarda zorbalık farkındalığı oluşturmayı amaçlayan, yapay zekâ destekli mobil platform.
 
