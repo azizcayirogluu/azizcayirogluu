@@ -35,6 +35,8 @@ Frontend, backend, veritabanı, mobil ve veri katmanlarının birlikte nasıl ç
 
 Hesap gerektirmeyen, gizlilik odaklı CV oluşturma platformu. 10 şablon, canlı A4 önizleme, PDF dışa aktarma ve isteğe bağlı yapay zekâ desteği sunar.
 
+**[Canlı Demo](https://kariyol.vercel.app/)**
+
 `Next.js` `React` `TypeScript` `Tailwind CSS` `IndexedDB` `Google Gemini`
 
 ### [Kahraman Dostum](https://github.com/azizcayirogluu/mobilFarkindalikUygulamasi)
