@@ -29,13 +29,25 @@ Frontend, backend, veritabanı, mobil ve veri katmanlarının birlikte nasıl ç
 | **Veri** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
 | **Araçlar** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
-## Öne Çıkan Proje
+## Öne Çıkan Projeler
 
 ### [Kariyol](https://github.com/azizcayirogluu/cvOlusturma)
 
 Hesap gerektirmeyen, gizlilik odaklı CV oluşturma platformu. 10 şablon, canlı A4 önizleme, PDF dışa aktarma ve isteğe bağlı yapay zekâ desteği sunar.
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `IndexedDB` `Google Gemini`
+
+### [Mobil Farkındalık Uygulaması](https://github.com/azizcayirogluu/mobilFarkindalikUygulamasi)
+
+Farkındalık oluşturmaya yönelik mobil uygulama projesi.
+
+### [Eğitici Çocuk Uygulaması](https://github.com/azizcayirogluu/egitici-cocuk-uygulamasi)
+
+Çocuklara yönelik eğitici uygulama projesi.
+
+### [MyPortfolio](https://github.com/azizcayirogluu/MyPortfolio)
+
+Kişisel portföy projesi.
 
 ## Çalışma Alanları
 
